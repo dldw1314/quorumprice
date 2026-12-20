@@ -1,0 +1,19 @@
+test_archived_hours (test_quorum.LiveReplay.test_archived_hours) ... ok
+test_excluded_source (test_quorum.LiveReplay.test_excluded_source) ... ok
+test_outside_range (test_quorum.LiveReplay.test_outside_range) ... ok
+test_wrong_pair (test_quorum.LiveReplay.test_wrong_pair) ... ok
+test_consensus_abort_no_write (test_quorum.PriceSafety.test_consensus_abort_no_write) ... ok
+test_http_error_ignored (test_quorum.PriceSafety.test_http_error_ignored) ... ok
+test_isolated_keys (test_quorum.PriceSafety.test_isolated_keys) ... ok
+test_outage (test_quorum.PriceSafety.test_outage) ... ok
+test_permutation_invariance (test_quorum.PriceSafety.test_permutation_invariance) ... ok
+test_bad_cents (test_quorum.QuorumTests.test_bad_cents) ... ok
+test_spread (test_quorum.QuorumTests.test_spread) ... ok
+test_three_formats (test_quorum.QuorumTests.test_three_formats) ... ok
+test_time (test_quorum.QuorumTests.test_time) ... ok
+test_wrong_hour_and_duplicate (test_quorum.QuorumTests.test_wrong_hour_and_duplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.030s
+
+OK

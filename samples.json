@@ -1,0 +1,104 @@
+[
+  {
+    "fetched_utc": "2026-12-20T06:07:28.816305+00:00",
+    "responses": {
+      "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2024-01-01T00:00:00Z&end=2024-01-01T01:00:00Z": "[[1704070800,42415,42749.99,42453.83,42594.68,396.20192444],[1704067200,42261.58,42543.64,42288.58,42452.66,379.19725348]]",
+      "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=3600&limit=1&start=1704067200&end=1704070799": "{\"data\": {\"pair\": \"BTC/USD\", \"ohlc\": [{\"timestamp\": \"1704067200\", \"open\": \"42258.00\", \"high\": \"42533.00\", \"low\": \"42257.00\", \"close\": \"42470.00\", \"volume\": \"40.03130987\"}]}}",
+      "https://api-pub.bitfinex.com/v2/candles/trade:1h:tBTCUSD/hist?start=1704067200000&end=1704070799999&limit=1": "[[1704067200000,42331,42522,42591,42331,9.03426154]]"
+    },
+    "local_report": {
+      "key": "a-sample",
+      "hour": "1704067200",
+      "sources": [
+        "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2024-01-01T00:00:00Z&end=2024-01-01T01:00:00Z",
+        "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=3600&limit=1&start=1704067200&end=1704070799",
+        "https://api-pub.bitfinex.com/v2/candles/trade:1h:tBTCUSD/hist?start=1704067200000&end=1704070799999&limit=1"
+      ],
+      "closes_cents": [
+        4245266,
+        4247000,
+        4252200
+      ],
+      "verdict": "FULL",
+      "btc_usd_cents": 4247000,
+      "venues": [
+        "coinbase",
+        "bitstamp",
+        "bitfinex"
+      ],
+      "used": [
+        "coinbase",
+        "bitstamp",
+        "bitfinex"
+      ]
+    }
+  },
+  {
+    "fetched_utc": "2026-12-20T06:07:29.872412+00:00",
+    "responses": {
+      "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2025-01-01T00:00:00Z&end=2025-01-01T01:00:00Z": "[[1735693200,93393.06,94224.3,94207.31,93423.47,198.57917976],[1735689600,93281.63,94321.25,93347.59,94209.02,337.5816636]]",
+      "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=3600&limit=1&start=1735689600&end=1735693199": "{\"data\": {\"pair\": \"BTC/USD\", \"ohlc\": [{\"timestamp\": \"1735689600\", \"open\": \"93347.00\", \"high\": \"94272.00\", \"low\": \"93318.00\", \"close\": \"94211.00\", \"volume\": \"63.60429213\"}]}}",
+      "https://api-pub.bitfinex.com/v2/candles/trade:1h:tBTCUSD/hist?start=1735689600000&end=1735693199999&limit=1": "[[1735689600000,93758,94557,94626,93659,45.27194325]]"
+    },
+    "local_report": {
+      "key": "a-sample",
+      "hour": "1735689600",
+      "sources": [
+        "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2025-01-01T00:00:00Z&end=2025-01-01T01:00:00Z",
+        "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=3600&limit=1&start=1735689600&end=1735693199",
+        "https://api-pub.bitfinex.com/v2/candles/trade:1h:tBTCUSD/hist?start=1735689600000&end=1735693199999&limit=1"
+      ],
+      "closes_cents": [
+        9420902,
+        9421100,
+        9455700
+      ],
+      "verdict": "FULL",
+      "btc_usd_cents": 9421100,
+      "venues": [
+        "coinbase",
+        "bitstamp",
+        "bitfinex"
+      ],
+      "used": [
+        "coinbase",
+        "bitstamp",
+        "bitfinex"
+      ]
+    }
+  },
+  {
+    "fetched_utc": "2026-12-20T06:07:30.678392+00:00",
+    "responses": {
+      "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-01-01T00:00:00Z&end=2026-01-01T01:00:00Z": "[[1767229200,87642.2,87897.99,87650,87796.09,219.63371681],[1767225600,87456.1,87699.01,87497.95,87650.01,266.25995143]]",
+      "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=3600&limit=1&start=1767225600&end=1767229199": "{\"data\": {\"pair\": \"BTC/USD\", \"ohlc\": [{\"timestamp\": \"1767225600\", \"open\": \"87496.00\", \"high\": \"87690.00\", \"low\": \"87490.00\", \"close\": \"87662.00\", \"volume\": \"24.62205706\"}]}}",
+      "https://api-pub.bitfinex.com/v2/candles/trade:1h:tBTCUSD/hist?start=1767225600000&end=1767229199999&limit=1": "[[1767225600000,87722,87873,87930,87701,4.47955603]]"
+    },
+    "local_report": {
+      "key": "a-sample",
+      "hour": "1767225600",
+      "sources": [
+        "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-01-01T00:00:00Z&end=2026-01-01T01:00:00Z",
+        "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=3600&limit=1&start=1767225600&end=1767229199",
+        "https://api-pub.bitfinex.com/v2/candles/trade:1h:tBTCUSD/hist?start=1767225600000&end=1767229199999&limit=1"
+      ],
+      "closes_cents": [
+        8765001,
+        8766200,
+        8787300
+      ],
+      "verdict": "FULL",
+      "btc_usd_cents": 8766200,
+      "venues": [
+        "coinbase",
+        "bitstamp",
+        "bitfinex"
+      ],
+      "used": [
+        "coinbase",
+        "bitstamp",
+        "bitfinex"
+      ]
+    }
+  }
+]

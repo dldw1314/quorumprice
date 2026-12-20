@@ -1,0 +1,135 @@
+{
+  "sha256": "1b19047cade57a046386ef04119951091bff23ad31d8c832c5343ab4b2cf8c71",
+  "transactions": [
+    {
+      "method": "deploy",
+      "args": [],
+      "sender": "0x935b50d3D7B47aAa7369D6e2EC6FBb220a90E5e5",
+      "hash": "0x6a2d0ebfe5ab14883bfa4819a4709879575d134943e4a581ed93515e718e979d",
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "record",
+      "args": [
+        "1704067200",
+        "h1704067200"
+      ],
+      "sender": "0x935b50d3D7B47aAa7369D6e2EC6FBb220a90E5e5",
+      "key": "0x935b50d3d7b47aaa7369d6e2ec6fbb220a90e5e5-h1704067200",
+      "hash": "0xf5a1d021e231a0ef475a895fd0a296beeae04ec315b4e658314627907132681c",
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN",
+      "report": {
+        "btc_usd_cents": 4247000,
+        "closes_cents": [
+          4245266,
+          4247000,
+          4252200
+        ],
+        "hour": "1704067200",
+        "key": "0x935b50d3d7b47aaa7369d6e2ec6fbb220a90e5e5-h1704067200",
+        "sources": [
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2024-01-01T00:00:00Z&end=2024-01-01T01:00:00Z",
+          "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=3600&limit=1&start=1704067200&end=1704070799",
+          "https://api-pub.bitfinex.com/v2/candles/trade:1h:tBTCUSD/hist?start=1704067200000&end=1704070799999&limit=1"
+        ],
+        "used": [
+          "coinbase",
+          "bitstamp",
+          "bitfinex"
+        ],
+        "venues": [
+          "coinbase",
+          "bitstamp",
+          "bitfinex"
+        ],
+        "verdict": "FULL"
+      },
+      "matches": true
+    },
+    {
+      "method": "record",
+      "args": [
+        "1735689600",
+        "h1735689600"
+      ],
+      "sender": "0x935b50d3D7B47aAa7369D6e2EC6FBb220a90E5e5",
+      "key": "0x935b50d3d7b47aaa7369d6e2ec6fbb220a90e5e5-h1735689600",
+      "hash": "0xcce8b0222a686708e26bf5153e197d38bcf5ddc48a734a8eeed25c81e82dea94",
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN",
+      "report": {
+        "btc_usd_cents": 9421100,
+        "closes_cents": [
+          9420902,
+          9421100,
+          9455700
+        ],
+        "hour": "1735689600",
+        "key": "0x935b50d3d7b47aaa7369d6e2ec6fbb220a90e5e5-h1735689600",
+        "sources": [
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2025-01-01T00:00:00Z&end=2025-01-01T01:00:00Z",
+          "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=3600&limit=1&start=1735689600&end=1735693199",
+          "https://api-pub.bitfinex.com/v2/candles/trade:1h:tBTCUSD/hist?start=1735689600000&end=1735693199999&limit=1"
+        ],
+        "used": [
+          "coinbase",
+          "bitstamp",
+          "bitfinex"
+        ],
+        "venues": [
+          "coinbase",
+          "bitstamp",
+          "bitfinex"
+        ],
+        "verdict": "FULL"
+      },
+      "matches": true
+    },
+    {
+      "method": "record",
+      "args": [
+        "1767225600",
+        "h1767225600"
+      ],
+      "sender": "0x935b50d3D7B47aAa7369D6e2EC6FBb220a90E5e5",
+      "key": "0x935b50d3d7b47aaa7369d6e2ec6fbb220a90e5e5-h1767225600",
+      "hash": "0xf8108bd9c6cae663a0efa1b0a1c35421492c273fdbc1c6831105b62d93093fd3",
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN",
+      "report": {
+        "btc_usd_cents": 8766200,
+        "closes_cents": [
+          8765001,
+          8766200,
+          8787300
+        ],
+        "hour": "1767225600",
+        "key": "0x935b50d3d7b47aaa7369d6e2ec6fbb220a90e5e5-h1767225600",
+        "sources": [
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=3600&start=2026-01-01T00:00:00Z&end=2026-01-01T01:00:00Z",
+          "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=3600&limit=1&start=1767225600&end=1767229199",
+          "https://api-pub.bitfinex.com/v2/candles/trade:1h:tBTCUSD/hist?start=1767225600000&end=1767229199999&limit=1"
+        ],
+        "used": [
+          "coinbase",
+          "bitstamp",
+          "bitfinex"
+        ],
+        "venues": [
+          "coinbase",
+          "bitstamp",
+          "bitfinex"
+        ],
+        "verdict": "FULL"
+      },
+      "matches": true
+    }
+  ],
+  "address": "0x549D46Adc40DDC2ca5cd45b7611e3574b9943c34"
+}
